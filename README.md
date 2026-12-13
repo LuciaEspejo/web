@@ -4,9 +4,7 @@ Web personal mínima, publicada al recibir cambios en la rama `main`.
 
 ## Clonar la web
 
-Registra tu clave pública en GitHub y usa
-`git clone git@github.com:LuciaEspejo/web.git`.
-
+git clone git@github.com:LuciaEspejo/web.git
 
 ## Configurar Git
 
