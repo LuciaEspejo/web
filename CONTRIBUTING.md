@@ -15,6 +15,9 @@ Fusiona la rama en `main` con `git merge`, publica con `git push` y borra la ram
 
 ## Pull requests
 
-Envía tu rama con `git push -u origin rama`,
-abre una pull request en GitHub y pide una
-revisión. Se fusiona cuando está aprobada.
+1. Crea una rama para cada cambio.
+2. Sube la rama a GitHub con `git push -u origin nombre-rama`.
+3. En GitHub, entra en Pull requests y pulsa New pull request.
+4. Selecciona `main` como base y tu rama como compare.
+5. Pulsa Create pull request y solicita una revisión.
+6. Cuando esté aprobada, integra los cambios en main.
