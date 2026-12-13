@@ -4,13 +4,9 @@ Web personal mínima, publicada al recibir cambios en la rama `main`.
 
 ## Clonar la web
 
-En este ejercicio, el remoto local está en `../alwaysdata-local/repos/web.git`:
+Registra tu clave pública en GitHub y usa
+`git clone git@github.com:LuciaEspejo/web.git`.
 
-```sh
-git clone ../alwaysdata-local/repos/web.git web-copia
-```
-
-Para publicar en Alwaysdata, configura el alias `alwaysdata` en `~/.ssh/config` con tu cuenta y clona `alwaysdata:repos/web.git`.
 
 ## Configurar Git
 
